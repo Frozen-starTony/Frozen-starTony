@@ -1,6 +1,6 @@
 # Frozen-starTony
 
-![Guitar](assets/guitar.jpg)
+![Guitar](assets/guitar-banner.jpg)
 
 I build practical tools in Python and C#, and I am currently learning Linux kernel work and mobile device porting.
 
